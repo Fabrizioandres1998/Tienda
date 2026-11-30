@@ -1,0 +1,17 @@
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/bin/Debug/net10.0/Tienda.Infrastructure.deps.json
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/bin/Debug/net10.0/Tienda.Infrastructure.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/bin/Debug/net10.0/Tienda.Infrastructure.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/bin/Debug/net10.0/Tienda.Application.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/bin/Debug/net10.0/Tienda.Domain.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/bin/Debug/net10.0/Tienda.Application.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/bin/Debug/net10.0/Tienda.Domain.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.csproj.AssemblyReference.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.AssemblyInfoInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.AssemblyInfo.cs
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.csproj.CoreCompileInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.I.5544573C.Up2Date
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/refint/Tienda.Infrastructure.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/ref/Tienda.Infrastructure.dll

@@ -1,0 +1,11 @@
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/Tienda.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/Tienda.Domain.AssemblyInfoInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/Tienda.Domain.AssemblyInfo.cs
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/Tienda.Domain.csproj.CoreCompileInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/bin/Debug/net10.0/Tienda.Domain.deps.json
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/bin/Debug/net10.0/Tienda.Domain.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/bin/Debug/net10.0/Tienda.Domain.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/Tienda.Domain.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/refint/Tienda.Domain.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/Tienda.Domain.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Domain/obj/Debug/net10.0/ref/Tienda.Domain.dll

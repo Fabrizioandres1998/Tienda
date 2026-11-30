@@ -1,0 +1,15 @@
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/bin/Debug/net10.0/Tienda.Application.deps.json
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/bin/Debug/net10.0/Tienda.Application.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/bin/Debug/net10.0/Tienda.Application.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/bin/Debug/net10.0/Tienda.Domain.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/bin/Debug/net10.0/Tienda.Domain.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.Application.csproj.AssemblyReference.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.Application.AssemblyInfoInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.Application.AssemblyInfo.cs
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.Application.csproj.CoreCompileInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.A.8EBB5F9B.Up2Date
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.Application.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/refint/Tienda.Application.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/Tienda.Application.pdb
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Application/obj/Debug/net10.0/ref/Tienda.Application.dll
