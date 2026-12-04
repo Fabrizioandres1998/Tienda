@@ -10,6 +10,7 @@
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.AssemblyInfoInputs.cache
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.AssemblyInfo.cs
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.csproj.CoreCompileInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.sourcelink.json
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.I.5544573C.Up2Date
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/Tienda.Infrastructure.dll
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.Infrastructure/obj/Debug/net10.0/refint/Tienda.Infrastructure.dll

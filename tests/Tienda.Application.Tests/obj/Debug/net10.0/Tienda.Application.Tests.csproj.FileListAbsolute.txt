@@ -93,6 +93,7 @@
 /home/fabrizio/Documentos/Proyectos backend/Tienda/tests/Tienda.Application.Tests/obj/Debug/net10.0/Tienda.Application.Tests.AssemblyInfoInputs.cache
 /home/fabrizio/Documentos/Proyectos backend/Tienda/tests/Tienda.Application.Tests/obj/Debug/net10.0/Tienda.Application.Tests.AssemblyInfo.cs
 /home/fabrizio/Documentos/Proyectos backend/Tienda/tests/Tienda.Application.Tests/obj/Debug/net10.0/Tienda.Application.Tests.csproj.CoreCompileInputs.cache
+/home/fabrizio/Documentos/Proyectos backend/Tienda/tests/Tienda.Application.Tests/obj/Debug/net10.0/Tienda.Application.Tests.sourcelink.json
 /home/fabrizio/Documentos/Proyectos backend/Tienda/tests/Tienda.Application.Tests/obj/Debug/net10.0/Tienda.A.770B98E5.Up2Date
 /home/fabrizio/Documentos/Proyectos backend/Tienda/tests/Tienda.Application.Tests/obj/Debug/net10.0/Tienda.Application.Tests.dll
 /home/fabrizio/Documentos/Proyectos backend/Tienda/tests/Tienda.Application.Tests/obj/Debug/net10.0/refint/Tienda.Application.Tests.dll
