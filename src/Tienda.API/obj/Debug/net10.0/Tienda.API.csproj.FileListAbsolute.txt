@@ -38,3 +38,10 @@
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/obj/Debug/net10.0/Tienda.API.pdb
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/obj/Debug/net10.0/Tienda.API.genruntimeconfig.cache
 /home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/obj/Debug/net10.0/ref/Tienda.API.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/bin/Debug/net10.0/FluentValidation.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/bin/Debug/net10.0/MediatR.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/bin/Debug/net10.0/MediatR.Contracts.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll

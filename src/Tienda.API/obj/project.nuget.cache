@@ -1,10 +1,17 @@
 {
   "version": 2,
-  "dgSpecHash": "1OGq/s6ts2Y=",
+  "dgSpecHash": "K8QZ4F3Qdeo=",
   "success": true,
   "projectFilePath": "/home/fabrizio/Documentos/Proyectos backend/Tienda/src/Tienda.API/Tienda.API.csproj",
   "expectedPackageFiles": [
+    "/home/fabrizio/.nuget/packages/fluentvalidation/12.2.0/fluentvalidation.12.2.0.nupkg.sha512",
+    "/home/fabrizio/.nuget/packages/mediatr/15.0.0/mediatr.15.0.0.nupkg.sha512",
+    "/home/fabrizio/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
     "/home/fabrizio/.nuget/packages/microsoft.aspnetcore.openapi/10.0.13/microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
+    "/home/fabrizio/.nuget/packages/microsoft.identitymodel.abstractions/8.14.0/microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512",
+    "/home/fabrizio/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.14.0/microsoft.identitymodel.jsonwebtokens.8.14.0.nupkg.sha512",
+    "/home/fabrizio/.nuget/packages/microsoft.identitymodel.logging/8.14.0/microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
+    "/home/fabrizio/.nuget/packages/microsoft.identitymodel.tokens/8.14.0/microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
     "/home/fabrizio/.nuget/packages/microsoft.openapi/2.12.2/microsoft.openapi.2.12.2.nupkg.sha512"
   ],
   "logs": []
