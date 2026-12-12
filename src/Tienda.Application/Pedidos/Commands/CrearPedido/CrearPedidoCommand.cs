@@ -1,7 +1,7 @@
 using MediatR;
 
 namespace Tienda.Application.Pedidos.Commands.CrearPedido;
-
+//el command lleva todos los atributos que no se asignan en el constructor inicial
 public record CrearPedidoCommand(
     Guid ClienteId,
     string Moneda,
